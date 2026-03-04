@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Richard Diaz — Diseñador digital especializado en productos digitales, UX/UI, branding y diseño web. Portfolio creativo con proyectos premium." />
+  <meta name="keywords" content="Richard Diaz, diseño digital, UX/UI, branding, portafolio, diseñador, productos digitales" />
+  <meta name="author" content="Richard Diaz" />
+  <meta property="og:title" content="Richard Diaz — Diseñador Digital" />
+  <meta property="og:description" content="Diseñador digital especializado en productos digitales, UX/UI y branding." />
+  <meta property="og:type" content="website" />
+  <title>Richard Diaz — Diseñador Digital &amp; Creativo</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>◆</text></svg>" />
+</head>
+<body>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-content">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#hero" class="nav-logo">
+        RD<span class="logo-dot"></span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" data-nav>Sobre Mí</a>
+        <a href="#portfolio" data-nav>Portafolio</a>
+        <a href="#case-study" data-nav>Caso de Estudio</a>
+        <a href="#services" data-nav>Servicios</a>
+        <a href="#testimonials" data-nav>Testimonios</a>
+        <a href="#contact" class="nav-cta" data-nav>Hablemos</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+  <section class="hero" id="hero">
+    <!-- Animated Background -->
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb--violet"></div>
+      <div class="hero-orb hero-orb--cyan"></div>
+      <div class="hero-orb hero-orb--lime"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Disponible para proyectos freelance
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line"><span class="line-inner">Diseñando</span></span>
+          <span class="line"><span class="line-inner"><span class="highlight">experiencias</span> que</span></span>
+          <span class="line"><span class="line-inner">transforman ideas.</span></span>
+        </h1>
+
+        <p class="hero-description">
+          Soy Richard Diaz — diseñador digital con pasión por crear productos que combinan 
+          estética, funcionalidad y una experiencia de usuario memorable.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn-primary magnetic" id="heroCta">
+            Ver proyectos
+            <span class="btn-arrow">→</span>
+          </a>
+          <a href="#contact" class="btn-secondary magnetic">
+            Contáctame
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       ABOUT SECTION
+       ============================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Left: Image -->
+        <div class="about-image-wrapper reveal-left">
+          <img 
+            src="assets/img/portrait.png" 
+            alt="Richard Diaz — Diseñador Digital" 
+            class="about-image" 
+            loading="lazy"
+          />
+        </div>
+
+        <!-- Right: Content -->
+        <div class="about-content reveal-right">
+          <div>
+            <span class="section-label">Sobre Mí</span>
+            <h2 class="section-title">Diseñador digital con alma creativa</h2>
+          </div>
+
+          <p class="about-text">
+            Hola, soy <strong>Richard Diaz</strong>, tengo 23 años y soy un apasionado del diseño 
+            digital y la música. Creo que el buen diseño nace de la intersección entre la estrategia 
+            y la emoción — cada pixel cuenta una historia.
+          </p>
+          <p class="about-text">
+            Me especializo en <strong>productos digitales</strong>, desde apps móviles hasta 
+            sistemas de branding completos. Mi enfoque combina investigación de usuario, 
+            pensamiento estratégico y una obsesión por los detalles visuales.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-item reveal">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Proyectos</div>
+            </div>
+            <div class="stat-item reveal">
+              <div class="stat-number">30+</div>
+              <div class="stat-label">Clientes</div>
+            </div>
+            <div class="stat-item reveal">
+              <div class="stat-number">3+</div>
+              <div class="stat-label">Años Exp.</div>
+            </div>
+          </div>
+
+          <div class="about-skills">
+            <h3>Herramientas &amp; Habilidades</h3>
+            <div class="skills-grid">
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Adobe XD</span>
+              <span class="skill-tag">Photoshop</span>
+              <span class="skill-tag">Illustrator</span>
+              <span class="skill-tag">After Effects</span>
+              <span class="skill-tag">Premiere Pro</span>
+              <span class="skill-tag">Blender</span>
+              <span class="skill-tag">HTML/CSS</span>
+              <span class="skill-tag">Prototyping</span>
+              <span class="skill-tag">Design Systems</span>
+              <span class="skill-tag">User Research</span>
+              <span class="skill-tag">Motion Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       PORTFOLIO GRID
+       ============================================ -->
+  <section class="portfolio section" id="portfolio">
+    <div class="container">
+      <div class="portfolio-header reveal">
+        <div>
+          <span class="section-label">Portafolio</span>
+          <h2 class="section-title">Proyectos seleccionados</h2>
+          <p class="section-subtitle">
+            Una muestra de mi trabajo más reciente en diseño de productos digitales, branding y experiencias interactivas.
+          </p>
+        </div>
+
+        <div class="portfolio-filters">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="uxui">UX/UI</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="motion">Motion</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+        </div>
+      </div>
+
+      <div class="portfolio-grid stagger-children" id="portfolioGrid">
+
+        <!-- Card 1 -->
+        <div class="portfolio-card reveal" data-category="uxui">
+          <div class="portfolio-card-image">
+            <img src="assets/img/project-app.png" alt="NovaPay — App Fintech" loading="lazy" />
+            <div class="portfolio-card-overlay">
+              <span class="overlay-cta">Ver proyecto →</span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <span class="portfolio-card-category">UX/UI Design</span>
+            <h3 class="portfolio-card-title">NovaPay — Fintech App</h3>
+            <p class="portfolio-card-desc">Diseño completo de app de banca digital con enfoque en accesibilidad.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="portfolio-card reveal" data-category="branding">
+          <div class="portfolio-card-image">
+            <img src="assets/img/project-branding.png" alt="Lumière — Brand Identity" loading="lazy" />
+            <div class="portfolio-card-overlay">
+              <span class="overlay-cta">Ver proyecto →</span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <span class="portfolio-card-category">Branding</span>
+            <h3 class="portfolio-card-title">Lumière — Brand Identity</h3>
+            <p class="portfolio-card-desc">Identidad de marca premium para boutique de moda sostenible.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="portfolio-card reveal" data-category="web">
+          <div class="portfolio-card-image">
+            <img src="assets/img/project-web.png" alt="Artisan Commerce — Web Design" loading="lazy" />
+            <div class="portfolio-card-overlay">
+              <span class="overlay-cta">Ver proyecto →</span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <span class="portfolio-card-category">Web Design</span>
+            <h3 class="portfolio-card-title">Artisan Commerce</h3>
+            <p class="portfolio-card-desc">E-commerce de lujo con experiencia de compra inmersiva y elegante.</p>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="portfolio-card reveal" data-category="motion">
+          <div class="portfolio-card-image">
+            <img src="assets/img/project-motion.png" alt="Synthwave — Motion Graphics" loading="lazy" />
+            <div class="portfolio-card-overlay">
+              <span class="overlay-cta">Ver proyecto →</span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <span class="portfolio-card-category">Motion Design</span>
+            <h3 class="portfolio-card-title">Synthwave Festival</h3>
+            <p class="portfolio-card-desc">Paquete de motion graphics para festival de música electrónica.</p>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="portfolio-card reveal" data-category="uxui">
+          <div class="portfolio-card-image">
+            <img src="assets/img/project-uxui.png" alt="Metric — Dashboard UI" loading="lazy" />
+            <div class="portfolio-card-overlay">
+              <span class="overlay-cta">Ver proyecto →</span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <span class="portfolio-card-category">UX/UI Design</span>
+            <h3 class="portfolio-card-title">Metric — Analytics Dashboard</h3>
+            <p class="portfolio-card-desc">Panel de analítica con visualización de datos interactiva en tiempo real.</p>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="portfolio-card reveal" data-category="branding">
+          <div class="portfolio-card-image">
+            <img src="assets/img/project-branding.png" alt="Zenith — Rebranding" loading="lazy" />
+            <div class="portfolio-card-overlay">
+              <span class="overlay-cta">Ver proyecto →</span>
+            </div>
+          </div>
+          <div class="portfolio-card-info">
+            <span class="portfolio-card-category">Branding</span>
+            <h3 class="portfolio-card-title">Zenith — Rebranding</h3>
+            <p class="portfolio-card-desc">Renovación completa de marca para startup de tecnología educativa.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CASE STUDY
+       ============================================ -->
+  <section class="case-study section" id="case-study">
+    <div class="container">
+      <span class="section-label reveal">Caso de Estudio</span>
+      <h2 class="section-title reveal">NovaPay — Reinventando la banca digital</h2>
+
+      <div class="case-study-showcase">
+        <div class="case-study-visual reveal-left">
+          <div class="case-study-image">
+            <img src="assets/img/project-app.png" alt="NovaPay Case Study Mockup" loading="lazy" />
+          </div>
+          <div class="case-study-badge">
+            Proyecto<br/>Destacado
+          </div>
+        </div>
+
+        <div class="case-study-info reveal-right">
+          <h3>Una experiencia financiera que conecta con las personas</h3>
+          <p>
+            NovaPay necesitaba reinventar su app de banca digital para conectar con la generación Z. 
+            El reto: simplificar operaciones financieras complejas sin sacrificar funcionalidad, 
+            creando una experiencia que se sintiera natural e intuitiva.
+          </p>
+          <p>
+            A través de investigación con usuarios, pruebas de usabilidad y un sistema de diseño 
+            modular, logramos reducir el tiempo de completar tareas clave en un 40% y aumentar 
+            la retención de usuarios en un 65%.
+          </p>
+
+          <div class="case-study-meta">
+            <div class="meta-item">
+              <label>Cliente</label>
+              <span>NovaPay Inc.</span>
+            </div>
+            <div class="meta-item">
+              <label>Rol</label>
+              <span>Lead UX/UI Designer</span>
+            </div>
+            <div class="meta-item">
+              <label>Duración</label>
+              <span>12 Semanas</span>
+            </div>
+            <div class="meta-item">
+              <label>Resultado</label>
+              <span>+65% Retención</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Process Steps -->
+      <div class="case-study-process">
+        <h3 class="section-title reveal" style="text-align: center;">Proceso creativo</h3>
+        <div class="process-steps stagger-children">
+          <div class="process-step reveal">
+            <div class="process-step-number">01</div>
+            <h4>Investigación</h4>
+            <p>Entrevistas con usuarios, análisis competitivo y mapeo de journey para entender puntos de dolor reales.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-step-number">02</div>
+            <h4>Ideación</h4>
+            <p>Brainstorming de soluciones, wireframes de baja fidelidad y priorización de features con el equipo.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-step-number">03</div>
+            <h4>Diseño Visual</h4>
+            <p>Sistema de diseño completo, componentes UI en Figma, prototipos interactivos de alta fidelidad.</p>
+          </div>
+          <div class="process-step reveal">
+            <div class="process-step-number">04</div>
+            <h4>Testing &amp; Entrega</h4>
+            <p>Pruebas de usabilidad, iteraciones basadas en feedback y handoff al equipo de desarrollo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SERVICES
+       ============================================ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="reveal" style="text-align: center; margin-bottom: var(--space-3xl);">
+        <span class="section-label">Servicios</span>
+        <h2 class="section-title">Lo que puedo hacer por ti</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          Ofrezco soluciones de diseño integral que abarcan desde la estrategia hasta la entrega final del producto.
+        </p>
+      </div>
+
+      <div class="services-grid stagger-children">
+
+        <div class="service-card reveal">
+          <div class="service-icon">🎨</div>
+          <h3>Diseño UX/UI</h3>
+          <p>
+            Interfaces intuitivas y visualmente impactantes. Desde wireframes hasta prototipos 
+            interactivos, diseño cada pantalla pensando en el usuario final.
+          </p>
+          <a href="#contact" class="service-link">Saber más <span>→</span></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">◆</div>
+          <h3>Branding &amp; Identidad</h3>
+          <p>
+            Creación de marcas memorables con personalidad propia. Logo, paleta de colores, 
+            tipografía, guidelines y todos los elementos de identidad visual.
+          </p>
+          <a href="#contact" class="service-link">Saber más <span>→</span></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">▶</div>
+          <h3>Motion Design</h3>
+          <p>
+            Animaciones y micro-interacciones que dan vida a las interfaces. Motion graphics 
+            para redes sociales, presentaciones y más.
+          </p>
+          <a href="#contact" class="service-link">Saber más <span>→</span></a>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">⬡</div>
+          <h3>Diseño Web</h3>
+          <p>
+            Sitios web responsivos con estética premium. Landing pages, e-commerce y 
+            plataformas web que convierten visitantes en clientes.
+          </p>
+          <a href="#contact" class="service-link">Saber más <span>→</span></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       TESTIMONIALS
+       ============================================ -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="reveal" style="text-align: center; margin-bottom: var(--space-3xl);">
+        <span class="section-label">Testimonios</span>
+        <h2 class="section-title">Lo que dicen mis clientes</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">
+          La satisfacción de mis clientes es mi mayor motivación. Aquí algunas de sus palabras.
+        </p>
+      </div>
+
+      <div class="testimonials-grid stagger-children">
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote-icon">"</div>
+          <p class="testimonial-text">
+            Richard transformó completamente nuestra app. El nuevo diseño no solo se ve increíble, 
+            sino que nuestros usuarios reportan una experiencia mucho más fluida. Los resultados 
+            hablan por sí solos.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MR</div>
+            <div class="testimonial-author-info">
+              <h4>María Rodríguez</h4>
+              <p>CEO, NovaPay</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote-icon">"</div>
+          <p class="testimonial-text">
+            Trabajar con Richard fue una experiencia increíble. Capturó la esencia de nuestra marca 
+            desde el primer boceto. Su capacidad para traducir ideas abstractas en diseño visual 
+            es excepcional.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">CL</div>
+            <div class="testimonial-author-info">
+              <h4>Carlos López</h4>
+              <p>Fundador, Lumière</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <div class="testimonial-quote-icon">"</div>
+          <p class="testimonial-text">
+            El sitio web que Richard diseñó para nosotros superó todas nuestras expectativas. 
+            Las ventas online aumentaron un 120% en el primer mes. Su atención al detalle 
+            es insuperable.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AS</div>
+            <div class="testimonial-author-info">
+              <h4>Ana Sánchez</h4>
+              <p>Directora de Marketing, Artisan</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       CONTACT
+       ============================================ -->
+  <section class="contact section" id="contact">
+    <div class="contact-bg-orb"></div>
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Left: Info -->
+        <div class="contact-info reveal-left">
+          <div>
+            <span class="section-label">Contacto</span>
+            <h3>¿Tienes un proyecto<br/>en mente?</h3>
+          </div>
+          <p>
+            Me encanta conocer nuevos proyectos y personas creativas. 
+            Escríbeme y hablemos sobre cómo puedo ayudarte a hacer realidad tu visión.
+          </p>
+
+          <div style="display: flex; flex-direction: column; gap: var(--space-lg);">
+            <div class="contact-detail">
+              <span class="contact-detail-icon">✉</span>
+              <span>richard@diazdesign.com</span>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon">📍</span>
+              <span>Disponible worldwide — remoto</span>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="#" class="social-link magnetic" aria-label="Behance">Be</a>
+            <a href="#" class="social-link magnetic" aria-label="Dribbble">Dr</a>
+            <a href="#" class="social-link magnetic" aria-label="Instagram">Ig</a>
+            <a href="#" class="social-link magnetic" aria-label="LinkedIn">Li</a>
+            <a href="#" class="social-link magnetic" aria-label="Twitter / X">X</a>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <form class="contact-form reveal-right" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="formName" placeholder="Tu nombre" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <input type="email" id="formEmail" placeholder="Tu email" required autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <input type="text" id="formSubject" placeholder="Asunto" />
+          </div>
+          <div class="form-group">
+            <textarea id="formMessage" placeholder="Cuéntame sobre tu proyecto..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit magnetic">
+            Enviar mensaje
+            <span>→</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        RD<span class="logo-dot"></span>
+      </div>
+      <p class="footer-text">© 2026 Richard Diaz. Diseñado con pasión y muchos cafés ☕</p>
+      <div class="footer-links">
+        <a href="#about">Sobre Mí</a>
+        <a href="#portfolio">Portafolio</a>
+        <a href="#contact">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
